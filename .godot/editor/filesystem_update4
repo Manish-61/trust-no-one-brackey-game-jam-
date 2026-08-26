@@ -1,4 +1,5 @@
-res://scenes/player.tscn
 res://scenes/player/player.tscn
 res://scenes/player/player.gd
+res://scenes/bullet/bullet.tscn
+res://scenes/bullet/bullet.gd
 res://scenes/test-level.tscn

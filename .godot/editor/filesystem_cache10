@@ -1,15 +1,16 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1787662703
+::res://::1787757194
 icon.svg::CompressedTexture2D::903429755910982854::1787503713::1787656577::1::::<><><>0<>0<>534c2c5b7a328d796008e6a9c44979e3<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1787503713::0::1::::<><><>0<>0<><>::
 ::res://assets/::1787661127
-::res://assets/temporary/::1787681339
+::res://assets/temporary/::1787759939
+pistol_bullet.png::CompressedTexture2D::8542428012996593571::1787759911::1787759983::1::::<><><>0<>0<>1143c2617ca3eeaa61ee5ba7a8c068c9<>res://.godot/imported/pistol_bullet.png-f2fd92d2389de9c651238879e5f50a76.ctex::
 survivor character v4.2 spritesheet.png::CompressedTexture2D::3139955629770344404::1787662021::1787681343::1::::<><><>0<>0<>cace6f60e0c6bf7956506e93a0a9f2cb<>res://.godot/imported/survivor character v4.2 spritesheet.png-dce79cf8c47c407b7d2627424d56b8c9.ctex::
-::res://scenes/::1787662703
+::res://scenes/::1787683392
 main.tscn::PackedScene::4816771482528122294::1787659380::0::1::::<><><>0<>0<><>::uid://bacoiyat1dymp::::res://scripts/main.gd
-test-level.tscn::PackedScene::8907888153032714079::1787659424::0::1::::<><><>0<>0<><>::
-::res://scenes/player/::1787681310
-player.tscn::PackedScene::3829551789216415470::1787681310::0::1::::<><><>0<>0<><>::uid://cvkgj2cj41gka::::res://scenes/player/player.gd
-player.gd::GDScript::6267832657095987244::1787681310::0::1::::<>CharacterBody2D<><>0<>0<><>::
+test-level.tscn::PackedScene::8907888153032714079::1787683392::0::1::::<><><>0<>0<><>::uid://butcfngi8nbso::::res://scenes/player/player.tscn
+::res://scenes/player/::1787683356
+player.gd::GDScript::6267832657095987244::1787683356::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::3829551789216415470::1787682985::0::1::::<><><>0<>0<><>::uid://cvkgj2cj41gka::::res://scenes/player/player.gd<>uid://bk0au0x41r2r5::::res://assets/temporary/survivor character v4.2 spritesheet.png
 ::res://scripts/::1787503713
 main.gd::GDScript::2391415024909757599::1787503713::0::1::::<>Node2D<><>0<>0<><>::

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://doy1qv1tyhct"]
+
+[ext_resource type="Texture2D" uid="uid://dtyasn0vv2s7t" path="res://assets/temporary/pistol_bullet.png" id="1_7c8un"]
+[ext_resource type="Script" uid="uid://b3ffl6k7dng6b" path="res://scenes/bullet/bullet.gd" id="1_83itf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3wbol"]
+size = Vector2(14, 4)
+
+[node name="Bullet" type="Node2D" unique_id=1232621653]
+script = ExtResource("1_83itf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1608570107]
+rotation = -1.5707964
+scale = Vector2(0.5648068, 0.56465626)
+texture = ExtResource("1_7c8un")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=483156798]
+collision_layer = 4
+collision_mask = 2
+motion_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1714147638]
+shape = SubResource("RectangleShape2D_3wbol")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1346866686]
+position = Vector2(-12, -11)
+rect = Rect2(-10, -10, 44, 44)
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

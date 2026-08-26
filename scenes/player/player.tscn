@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bk0au0x41r2r5" path="res://assets/temporary/survivor character v4.2 spritesheet.png" id="2_dovo2"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_3wbol"]
+radius = 20.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1836772203]
 script = ExtResource("1_dovo2")
@@ -15,4 +16,8 @@ hframes = 5
 frame = 1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=265706576]
+position = Vector2(-10, 0)
 shape = SubResource("CircleShape2D_3wbol")
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=101797709]
+position = Vector2(16, 14)
